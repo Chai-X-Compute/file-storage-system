@@ -1,4 +1,4 @@
-# Cloud-Based File Storage System
+# File Storage System
 
 A secure and user-friendly cloud storage application built with Flask and MySQL.
 
